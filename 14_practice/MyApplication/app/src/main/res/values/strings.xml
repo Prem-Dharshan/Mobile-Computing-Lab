@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="spinner_options">
+        <item>Domestic</item>
+        <item>Commercial</item>
+    </string-array>
+</resources>
